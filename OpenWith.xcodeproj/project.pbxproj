@@ -1,0 +1,454 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		27DCFF8CF48FD0508B89A64B /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796F47565A169525F25A8FF7 /* Settings.swift */; };
+		466184342E2430EA38CED31F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D21F5D52456110E5ED618D5E /* SettingsView.swift */; };
+		640ABA902B8C79FE8FD5B94C /* FinderSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED36547771B047F93BF85586 /* FinderSync.swift */; };
+		74BE0343E27E342D06221C46 /* OpenWithFinderExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6D9172340699EAAF5F8D83AC /* OpenWithFinderExtension.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		9D0649882BDC185BA02FAED0 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796F47565A169525F25A8FF7 /* Settings.swift */; };
+		AFFB0455EC457D88C6120B86 /* OpenWithApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 016D8FAC721228ED88166182 /* OpenWithApp.swift */; };
+		CE6D2D4D56A14DAEDA2F0B2F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 301CB9E04AEAEE008C483DEF /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DA1C1C80CD252A3578B304B5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 990FF81B7F7681DE599D576E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 284CB207BF6E5BBC6A565999;
+			remoteInfo = OpenWithFinderExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9743541EA101E63704987170 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				74BE0343E27E342D06221C46 /* OpenWithFinderExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		016D8FAC721228ED88166182 /* OpenWithApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenWithApp.swift; sourceTree = "<group>"; };
+		1B9082FFCCCEE5F559863EAA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		301CB9E04AEAEE008C483DEF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		599C23A69BBBB30940008C34 /* OpenWith.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = OpenWith.entitlements; sourceTree = "<group>"; };
+		6D9172340699EAAF5F8D83AC /* OpenWithFinderExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OpenWithFinderExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		796F47565A169525F25A8FF7 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		8583DB05EF96A65A25ED60CF /* OpenWith.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenWith.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CED9D7AA07A5BFB28F7B4A26 /* FinderExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FinderExtension.entitlements; sourceTree = "<group>"; };
+		D21F5D52456110E5ED618D5E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		ED36547771B047F93BF85586 /* FinderSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderSync.swift; sourceTree = "<group>"; };
+		F4244D1C997A50FE6AF0DA01 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		22D4F45C62FFEFE6ECC74AAE = {
+			isa = PBXGroup;
+			children = (
+				E0CA0825FE3A9BFF3898D671 /* App */,
+				927F9FEC7B494D5B0243B46A /* FinderExtension */,
+				7B3CC8CCE7AB53EA48414736 /* Shared */,
+				65533397B249A306D382464F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		65533397B249A306D382464F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8583DB05EF96A65A25ED60CF /* OpenWith.app */,
+				6D9172340699EAAF5F8D83AC /* OpenWithFinderExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7B3CC8CCE7AB53EA48414736 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				796F47565A169525F25A8FF7 /* Settings.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		927F9FEC7B494D5B0243B46A /* FinderExtension */ = {
+			isa = PBXGroup;
+			children = (
+				CED9D7AA07A5BFB28F7B4A26 /* FinderExtension.entitlements */,
+				ED36547771B047F93BF85586 /* FinderSync.swift */,
+				F4244D1C997A50FE6AF0DA01 /* Info.plist */,
+			);
+			path = FinderExtension;
+			sourceTree = "<group>";
+		};
+		E0CA0825FE3A9BFF3898D671 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				301CB9E04AEAEE008C483DEF /* Assets.xcassets */,
+				1B9082FFCCCEE5F559863EAA /* Info.plist */,
+				599C23A69BBBB30940008C34 /* OpenWith.entitlements */,
+				016D8FAC721228ED88166182 /* OpenWithApp.swift */,
+				D21F5D52456110E5ED618D5E /* SettingsView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0B619F804B9F6508847C42D0 /* OpenWith */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1BD26E68CFFBCA7B0A910EBA /* Build configuration list for PBXNativeTarget "OpenWith" */;
+			buildPhases = (
+				F19CF91A09FD5DE8BA8CC5BF /* Sources */,
+				2C9D7B3405606A0803704CA7 /* Resources */,
+				9743541EA101E63704987170 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5DE829B4B7A5393CD48F810A /* PBXTargetDependency */,
+			);
+			name = OpenWith;
+			packageProductDependencies = (
+			);
+			productName = OpenWith;
+			productReference = 8583DB05EF96A65A25ED60CF /* OpenWith.app */;
+			productType = "com.apple.product-type.application";
+		};
+		284CB207BF6E5BBC6A565999 /* OpenWithFinderExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51A12AB4F53CD964865745BA /* Build configuration list for PBXNativeTarget "OpenWithFinderExtension" */;
+			buildPhases = (
+				77FBD2911B3D8C674AC0DA67 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenWithFinderExtension;
+			packageProductDependencies = (
+			);
+			productName = OpenWithFinderExtension;
+			productReference = 6D9172340699EAAF5F8D83AC /* OpenWithFinderExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		990FF81B7F7681DE599D576E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0B619F804B9F6508847C42D0 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					284CB207BF6E5BBC6A565999 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 0E19A5DE48C826037F588659 /* Build configuration list for PBXProject "OpenWith" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 22D4F45C62FFEFE6ECC74AAE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 65533397B249A306D382464F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0B619F804B9F6508847C42D0 /* OpenWith */,
+				284CB207BF6E5BBC6A565999 /* OpenWithFinderExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2C9D7B3405606A0803704CA7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE6D2D4D56A14DAEDA2F0B2F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		77FBD2911B3D8C674AC0DA67 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				640ABA902B8C79FE8FD5B94C /* FinderSync.swift in Sources */,
+				27DCFF8CF48FD0508B89A64B /* Settings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F19CF91A09FD5DE8BA8CC5BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AFFB0455EC457D88C6120B86 /* OpenWithApp.swift in Sources */,
+				9D0649882BDC185BA02FAED0 /* Settings.swift in Sources */,
+				466184342E2430EA38CED31F /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5DE829B4B7A5393CD48F810A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 284CB207BF6E5BBC6A565999 /* OpenWithFinderExtension */;
+			targetProxy = DA1C1C80CD252A3578B304B5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0E253352A908292BFE93A1BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/OpenWith.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = app.openwith.OpenWith;
+				PRODUCT_NAME = OpenWith;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		3E09FD35473E631C3F252F1C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7C55ABDB7A790A9F532111BB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FinderExtension/FinderExtension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = FinderExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = app.openwith.OpenWith.FinderExtension;
+				PRODUCT_NAME = OpenWithFinderExtension;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		9B5AF8D43FE152E28689692C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FinderExtension/FinderExtension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = FinderExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = app.openwith.OpenWith.FinderExtension;
+				PRODUCT_NAME = OpenWithFinderExtension;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		D765FC44F9CB9ADFCDC0BF80 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F0945F53815CCF6D284E2D11 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/OpenWith.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = app.openwith.OpenWith;
+				PRODUCT_NAME = OpenWith;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0E19A5DE48C826037F588659 /* Build configuration list for PBXProject "OpenWith" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E09FD35473E631C3F252F1C /* Debug */,
+				D765FC44F9CB9ADFCDC0BF80 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1BD26E68CFFBCA7B0A910EBA /* Build configuration list for PBXNativeTarget "OpenWith" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0E253352A908292BFE93A1BF /* Debug */,
+				F0945F53815CCF6D284E2D11 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		51A12AB4F53CD964865745BA /* Build configuration list for PBXNativeTarget "OpenWithFinderExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9B5AF8D43FE152E28689692C /* Debug */,
+				7C55ABDB7A790A9F532111BB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 990FF81B7F7681DE599D576E /* Project object */;
+}
